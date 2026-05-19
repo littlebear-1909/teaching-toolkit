@@ -1,0 +1,9 @@
+{
+  "name": "teaching-toolkit",
+  "version": "1.1.0",
+  "description": "A complete AI teaching assistant — 27 skills grounded in internationally recognized educational frameworks (Bloom's Taxonomy, UbD, UDL, CEFR, CASEL, Danielson, Visible Learning). Covers lesson planning, assessment, student materials, communications, family engagement, progress tracking, differentiation, behavior support, conference prep, sub plans, ESL teaching, curriculum mapping, discussion facilitation, IEP goals, multi-perspective panel review, unit design, homework design, grading, academic integrity, classroom setup, gradebook management, professional development, language access, and primary school schedule building.",
+  "author": {
+    "name": "Matthew Rosenthal"
+  },
+  "keywords": ["education", "teaching", "lesson planning", "assessment", "rubric", "classroom", "ESL", "EFL", "IEP", "differentiation", "curriculum", "scheduling", "timetable", "grading", "homework"]
+}
