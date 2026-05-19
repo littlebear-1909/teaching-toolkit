@@ -1,0 +1,20 @@
+{
+  "name": "teaching-toolkit",
+  "owner": {
+    "name": "Matthew Rosenthal"
+  },
+  "metadata": {
+    "description": "A complete AI teaching assistant — 27 skills grounded in internationally recognized educational frameworks",
+    "version": "1.1.0",
+    "pluginRoot": "."
+  },
+  "plugins": [
+    {
+      "name": "teaching-toolkit",
+      "source": ".",
+      "description": "A complete AI teaching assistant — 27 skills grounded in internationally recognized educational frameworks (Bloom's Taxonomy, UbD, UDL, CEFR, Danielson, Visible Learning, PBIS)",
+      "version": "1.1.0",
+      "keywords": ["education", "teaching", "lesson planning", "assessment", "rubric", "classroom", "ESL", "EFL", "IEP", "differentiation", "curriculum", "scheduling", "grading", "homework"]
+    }
+  ]
+}
